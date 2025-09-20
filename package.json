@@ -1,0 +1,25 @@
+{
+  "name": "test-doc-bot",
+  "version": "1.0.0",
+  "description": "Next-Gen Testing Documentation Bot for Hackathons",
+  "main": "test-doc-bot.js",
+  "bin": {
+    "test-doc-bot": "./test-doc-bot.js"
+  },
+  "scripts": {
+    "start": "node test-doc-bot.js",
+    "demo": "node test-doc-bot.js ./demo-project --comprehensive --json",
+    "test": "node test-doc-bot.js ./ --theme hackathon"
+  },
+  "keywords": [
+    "testing",
+    "documentation",
+    "automation",
+    "devops",
+    "hackathon",
+    "qa",
+    "ci-cd"
+  ],
+  "author": "Lia",
+  "license": "MIT"
+}

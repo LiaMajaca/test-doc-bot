@@ -1,0 +1,45 @@
+{
+  "structure": {
+    "_files": [
+      {
+        "name": "package.json",
+        "ext": ".json",
+        "size": 559,
+        "isTest": false,
+        "isConfig": false
+      },
+      {
+        "name": "test-doc-bot.js",
+        "ext": ".js",
+        "size": 26881,
+        "isTest": false,
+        "isConfig": false
+      }
+    ]
+  },
+  "testFrameworks": [],
+  "cicd": {},
+  "architecture": {
+    "hasAPI": false,
+    "hasDatabase": false
+  },
+  "performance": {
+    "hasConfig": false
+  },
+  "security": {
+    "hasConfig": false
+  },
+  "dependencies": {
+    "type": "npm",
+    "production": {},
+    "development": {},
+    "scripts": {
+      "start": "node test-doc-bot.js",
+      "demo": "node test-doc-bot.js ./demo-project --comprehensive --json",
+      "test": "node test-doc-bot.js ./ --theme hackathon"
+    },
+    "name": "test-doc-bot",
+    "description": "Next-Gen Testing Documentation Bot for Hackathons"
+  },
+  "metrics": {}
+}
